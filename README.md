@@ -2,7 +2,7 @@
 <h1 align="center">Dylan RAMI</h1>
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Dylan RAMI — Hybrid Intelligence" />
+  <img src="./assets/banner.gif" alt="Dylan RAMI — Hybrid Intelligence" />
 </p>
 
 <h3 align="center">⚙️ AI ENGINEER · 📍 PARIS, FRANCE</h3>
