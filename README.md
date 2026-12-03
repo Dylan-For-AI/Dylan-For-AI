@@ -7,10 +7,6 @@
 
 <h3 align="center">⚙️ AI ENGINEER · 📍 PARIS, FRANCE</h3>
 
-<p align="center">
-  <em>Building Intelligent Systems for a Smarter Future.</em>
-</p>
-
 
 ## ABOUT ME
 
