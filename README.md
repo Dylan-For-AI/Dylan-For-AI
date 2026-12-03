@@ -1,5 +1,5 @@
 
-<h1 align="center">DYLAN RAMI</h1>
+<h1 align="center">Dylan RAMI</h1>
 
 <p align="center">
   <img src="./assets/banner.png" alt="Dylan RAMI — Hybrid Intelligence" />
@@ -7,78 +7,103 @@
 
 <h3 align="center">⚙️ AI ENGINEER · 📍 PARIS, FRANCE</h3>
 
+<p align="center">
+  <em>Building Intelligent Systems for a Smarter Future.</em>
+</p>
+
 
 ## ABOUT ME
 
-I build intelligent systems at the intersection of AI, software engineering, and autonomous workflows.
-Focused on AI-powered applications, intelligent integrations, and practical systems with real-world impact.
+I build intelligent systems at the intersection of artificial intelligence, software engineering, and autonomous workflows.
 
-## MY PROJECT
+My focus is on developing AI-powered applications, intelligent integrations, and practical systems designed for real-world impact.
 
-<h3 align="center">NEWS-AI</h3>
+## PROJECTS
 
-<p align="center">
-  <strong>AI-POWERED NEWS INTELLIGENCE</strong><br/>
-  <em>Research · Discover · Analyze · Assist</em>
+| Projects | Description | Links |
+|:---|:---|:---:|
+| **news-ai-mcp-server** | AI-powered news intelligence, research, information discovery and editorial assistance. | [Project 01](https://dylan-for-ai.github.io/news-ai-showcase-portfolio/) |
+
+<sub>Note: The News-AI Engine is private. Its public showcase presents the project without exposing its internal implementation.</sub>
+
+## STACK
+
+### LANGUAGES
+
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
 </p>
 
-An AI-powered news intelligence and editorial assistance project exploring intelligent information discovery and research workflows.
+### AI & INTELLIGENT SYSTEMS
 
-<p align="center">
-  <a href="https://dylan-for-ai.github.io/news-ai-showcase-portfolio/">
-    <strong>EXPLORE NEWS-AI</strong>
-  </a>
-  ·
-  <a href="https://github.com/Dylan-For-AI/news-ai-showcase-portfolio/">
-    <strong>PUBLIC SHOWCASE</strong>
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/FastMCP-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="FastMCP" />
 </p>
 
-<sub>The News-AI Engine is private. Its public showcase presents the project without exposing its internal implementation.</sub>
+### DATA & INTEGRATION
 
-## TECHNOLOGY STACK
+<p>
+  <img src="https://img.shields.io/badge/feedparser-161B22?style=flat-square&logo=python&logoColor=white" alt="feedparser" />
+  <img src="https://img.shields.io/badge/httpx-161B22?style=flat-square&logo=python&logoColor=white" alt="httpx" />
+  <img src="https://img.shields.io/badge/BeautifulSoup-161B22?style=flat-square&logo=python&logoColor=white" alt="BeautifulSoup" />
+  <img src="https://img.shields.io/badge/uv-161B22?style=flat-square&logo=python&logoColor=white" alt="uv" />
+</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-202020?style=flat-square"/>
-  <img src="https://img.shields.io/badge/FastMCP-202020?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+### DEVELOPMENT ENVIRONMENT
+
+<p>
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-161B22?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
 ## GITHUB ANALYTICS
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>PROFILE & ACTIVITY</strong>
+      <br/><br/>
+      <img src="./github-metrics.svg" width="100%" alt="Profile and Activity"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>MOST USED LANGUAGES</strong>
+      <br/><br/>
+      <img src="./metrics-languages.svg" width="100%" alt="Most Used Languages"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>CONTRIBUTION ACTIVITY</strong>
+      <br/><br/>
+      <img src="./metrics-isocalendar.svg" width="100%" alt="Contribution Activity"/>
+    </td>
+  </tr>
+</table>
+
+## CONTACT
+
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+  Open to ideas, collaborations and ambitious projects.
 </p>
 
 <p align="center">
-  <img src="./metrics-languages.svg" alt="Most used languages" width="49%" />
-  <img src="./metrics-achievements.svg" alt="GitHub achievements" width="49%" />
-</p>
-
-<p align="center">
-  <img src="./metrics-isocalendar.svg" alt="Contribution calendar" width="100%" />
+  <a href="https://github.com/Dylan-For-AI">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/dylanrami10/">LinkedIn</a> ·
+  <a href="mailto:dylanrami.pro@outlook.com">Email</a>
 </p>
 
 ---
-
 <p align="center">
   <strong>HYBRID INTELLIGENCE</strong><br/>
   <em>Building Intelligent Systems for a Smarter Future.</em>
 </p>
-
-<p align="center">
-  <a href="https://github.com/Dylan-For-AI">GITHUB</a> ·
-  <a href="https://www.linkedin.com/in/dylanrami10/">LINKEDIN</a> ·
-  <a href="mailto:dylanrami.pro@outlook.com">EMAIL</a>
-</p>
-
----
 
 <p align="center">
   <sub>Designed & engineered by Dylan RAMI · AI Engineer</sub>
