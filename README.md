@@ -1,105 +1,113 @@
-<h1 align="center">Dylan RAMI</h1>
+<h1 align="center">Hi, I'm Dylan RAMI</h1>
 
 <p align="center">
   <img src="./assets/banner.gif" alt="Dylan RAMI — Hybrid Intelligence" />
 </p>
 
-<h3 align="center">⚙️ AI ENGINEER × CYBERSECURITY · 📍 PARIS, FRANCE</h3>
+<h3 align="center">⚙️ AI ENGINEER · 🛠️ LLM WORKFLOWS FOR IT OPERATIONS · 📍 PARIS, FRANCE</h3>
 
 <p align="center">
-  <strong>🎯 Looking for a work-study position (alternance) in AI engineering, starting [month year].</strong>
+    <em>LLM workflows for IT operations, with a human in the loop.</em>
 </p>
-
 
 ## ABOUT ME
 
-I build AI agents and MCP servers in Python, and I'm specializing in **AI × security**: agents that help defenders triage alerts and analyze logs, and tools that test how safe AI agents really are.
+I build **LLM workflows for IT operations**: agents that triage tickets, draft sourced answers and detect incidents, always with a human in the loop.
 
-My approach is **hybrid intelligence**: the AI does the heavy lifting, a human makes the final call. Every system I build is measured, tested and explainable.
+I started on the other side of the ticket as an IT support technician: answering users, diagnosing incidents, tracking tickets in **EasyVista** and writing procedures and compatibility checks. I know the real pain points: repetitive requests, unclear priorities, outages hidden in a flood of tickets, and documentation that goes stale.
 
-Outside of code: football, gaming, fitness, and building tools I actually use.
+Every system I build is tested, measured and demoed.
 
-## FOCUS
+## FROM IT SUPPORT TO AI ENGINEERING
 
-| 🛡️ AI for defense | 🧪 Security of AI | 📏 Evaluation |
-|:---|:---|:---|
-| Agents that triage security alerts and explain their reasoning | Testing MCP servers and LLM agents for prompt injection and unsafe tools | Measuring quality, catching regressions, proving it works |
+| 🎧 What I lived in IT support | 🤖 What I build now |
+|:---|:---|
+| Answering the same questions again and again | RAG agents that draft sourced answers for a human to approve |
+| Guessing ticket priority | Automatic triage with measured accuracy |
+| Spotting an outage in a flood of tickets | Incident detection by clustering similar tickets |
+| Documentation that nobody updates | A knowledge base drafted from resolved tickets |
 
-## HOW I THINK ABOUT AI × SECURITY
+## SUPPORT COCKPIT
 
 ```mermaid
 flowchart LR
-    A[Logs & alerts] --> B[AI agent<br/>triage + explanation]
-    B --> C{Human review}
-    C -->|Confirm| D[Action / report]
-    C -->|Reject| E[Feedback loop]
-    E --> B
-    B -.-> F[Evaluation<br/>metrics & regression tests]
+    A["Ticket or call"] --> B["Triage<br/>category + priority"]
+    B --> C["RAG draft<br/>with sources"]
+    C --> D{"Human review"}
+    D -->|Approve| E["Resolved"]
+    D -->|Edit| C
+    E --> F["Knowledge base update"]
+    F --> C
+    B --> G["Incident detection"]
+    C -.-> H["Evaluation<br/>quality metrics"]
 ```
 
-## PROJECTS
+Eight projects, one product. Each one is a standalone repository with tests, metrics and a demo, and together they form a single **Support Cockpit** demo.
 
-| Projects | Description | Status | Links |
+## MY PROJECTS
+
+| Project | What it does | Status | Links |
 |:---|:---|:---:|:---:|
-| **news-ai-mcp-server** | Human-in-the-loop news intelligence, research and editorial assistance (MCP). | ✅ Done | [Showcase](https://dylan-for-ai.github.io/news-ai-showcase-portfolio/) |
-| **[security-log-agent]** | AI agent that triages security alerts from logs, groups related events and explains each decision. Dashboard included. | 🔨 In progress | [Repo] |
-| **[mcp-security-tester]** | Automated tests for MCP servers and agents: prompt injection, data leaks, over-permissive tools. | 🗓️ Planned | — |
-| **[agent-eval-framework]** | Replays scenarios, scores agent behavior and detects regressions between models and prompts. | 🗓️ Planned | — |
-
-<sub>Note: The News-AI Engine is private. Its public showcase presents the project without exposing its internal implementation. Projects marked "Planned" or "In progress" use public datasets or a self-hosted lab only.</sub>
-
-## CURRENTLY
-
-- 🔨 **Building:** [security-log-agent]
-- 📚 **Learning:** Linux & networking, SOC fundamentals (TryHackMe), MITRE ATT&CK, OWASP Top 10 for LLM applications
-- 🎯 **Next:** MCP security tester and agent evaluation framework
+| **[ticket-triage]** | Classifies tickets and sets priority; accuracy measured on an annotated set. | ✅ Done | [Repo] |
+| **[support-rag-agent]** | Drafts sourced answers from a knowledge base; a human approves each one. | 🗓️ Planned | [Repo] |
+| **[response-evaluator]** | LLM-as-judge scoring, regression detection between models and prompts. | 🗓️ Planned | [Repo] |
+| **[incident-detector]** | Groups similar tickets and raises an alert on mass incidents. | 🗓️ Planned | [Repo] |
+| **[ticket-analytics]** | Dashboard of trends and root causes, with natural-language questions. | 🗓️ Planned | [Repo] |
+| **[troubleshooting-assistant]** | Guided diagnosis, e.g. a Windows 11 compatibility check. | 🗓️ Planned | [Repo] |
+| **[kb-auto-update]** | Drafts knowledge-base articles from resolved tickets and flags stale ones. | 🗓️ Planned | [Repo] |
+| **[voice-to-ticket]** | Transcribes a call, summarizes it and creates the ticket. | 🗓️ Planned | [Repo] |
 
 ## STACK
 
-### LANGUAGES
-
+LANGUAGES
 <p>
-  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL" />
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
 
-### AI & INTELLIGENT SYSTEMS
-
+AI & LLM APPLICATIONS
 <p>
-  <img src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/FastMCP-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="FastMCP" />
+<img src="https://img.shields.io/badge/LLM_Applications-161B22?style=flat-square" alt="LLM Applications" />
+<img src="https://img.shields.io/badge/RAG-161B22?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/MCP-161B22?style=flat-square" alt="MCP" />
+<img src="https://img.shields.io/badge/FastMCP-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="FastMCP" />
+<img src="https://img.shields.io/badge/LLM_Evaluation-161B22?style=flat-square" alt="LLM Evaluation" />
 </p>
 
-### DATA & INTEGRATION
-
+BACKEND & DATABASES
 <p>
-  <img src="https://img.shields.io/badge/feedparser-161B22?style=flat-square&logo=python&logoColor=white" alt="feedparser" />
-  <img src="https://img.shields.io/badge/httpx-161B22?style=flat-square&logo=python&logoColor=white" alt="httpx" />
-  <img src="https://img.shields.io/badge/BeautifulSoup-161B22?style=flat-square&logo=python&logoColor=white" alt="BeautifulSoup" />
+<img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
 </p>
 
-### SECURITY & ENGINEERING · IN PROGRESS
-
+TESTING & DEPLOYMENT
 <p>
-  <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/pytest-161B22?style=flat-square&logo=pytest&logoColor=0A9EDC" alt="pytest" />
-  <img src="https://img.shields.io/badge/TryHackMe-161B22?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-161B22?style=flat-square&logoColor=white" alt="MITRE ATT&CK" />
+<img src="https://img.shields.io/badge/pytest-161B22?style=flat-square&logo=pytest&logoColor=0A9EDC" alt="pytest" />
+<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
-### DEVELOPMENT ENVIRONMENT
-
+DATA COLLECTION
 <p>
-  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-161B22?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/uv-161B22?style=flat-square&logo=python&logoColor=white" alt="uv" />
+<img src="https://img.shields.io/badge/httpx-161B22?style=flat-square&logo=python&logoColor=white" alt="httpx" />
+<img src="https://img.shields.io/badge/BeautifulSoup-161B22?style=flat-square&logo=python&logoColor=white" alt="BeautifulSoup" />
+<img src="https://img.shields.io/badge/feedparser-161B22?style=flat-square&logo=python&logoColor=white" alt="feedparser" />
+</p>
+
+IT OPERATIONS & ITSM
+<p>
+<img src="https://img.shields.io/badge/EasyVista-161B22?style=flat-square" alt="EasyVista" />
+<img src="https://img.shields.io/badge/ITSM-161B22?style=flat-square" alt="ITSM" />
+<img src="https://img.shields.io/badge/Incident_Management-161B22?style=flat-square" alt="Incident Management" />
+<img src="https://img.shields.io/badge/Windows_Troubleshooting-161B22?style=flat-square&logo=windows&logoColor=0078D4" alt="Windows Troubleshooting" />
+</p>
+
+DEVELOPMENT ENVIRONMENT
+<p>
+<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
 </p>
 
 ## GITHUB ANALYTICS
@@ -129,7 +137,7 @@ flowchart LR
 ## CONTACT
 
 <p align="center">
-  Open to work-study opportunities in AI engineering and AI security.<br/>
+  Open to work-study opportunities in AI engineering.<br/>
   Ideas, collaborations and ambitious projects welcome.
 </p>
 
@@ -142,9 +150,9 @@ flowchart LR
 ---
 <p align="center">
   <strong>HYBRID INTELLIGENCE</strong><br/>
-  <em>AI agents that assist defenders, with a human in the loop.</em>
+  
 </p>
 
 <p align="center">
-  <sub>Designed & engineered by Dylan RAMI · AI Engineer × Cybersecurity</sub>
+  <sub>Designed & engineered by Dylan RAMI · AI Engineer · HETIC</sub>
 </p>
