@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **dylanrami.pro@outklook.com** For Collaboration/Project/Op
 
 ## 🔗 I am AI Engineer/Student/Founder. 
 
-I don't just study technology. I build, challenge and shape what comes next in AI.
+I build, challenge and shape what comes next in AI.
 
 Turning complex AI concepts into intelligent, reliable and secure systems. Exploring the boundaries of LLMs, RAG architectures and Applied AI to make artificial intelligence genuinely useful.
 
