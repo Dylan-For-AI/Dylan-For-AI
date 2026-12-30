@@ -36,3 +36,10 @@ Building ChronosAI with a vision to make healthcare AI more trustworthy. Challen
 ## 🌐 Contact Me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dylanrami10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dylanrami.pro@outlook.com) 
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Dylan-For-AI&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
