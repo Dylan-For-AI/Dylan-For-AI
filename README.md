@@ -24,6 +24,8 @@ Building ChronosAI with a vision to make healthcare AI more trustworthy. Challen
 
 
 # 📊 GitHub Stats:
+<div align="center">
+  
 ![](https://github-readme-stats.shion.dev/api?username=Dylan-For-AI&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Dylan-For-AI&theme=shadow_red&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Dylan-For-AI&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
