@@ -7,7 +7,7 @@
 
 Email Me 👉 ✉️ **dylanrami.pro@outklook.com** For Collaboration/Project/OpenToWork or Anything Else.
 
-## 🔗 I am AI Engineer/Student/Founder. 
+## 🔗 I am AI Engineer & AI Creator. 
 
 I build, challenge and shape what comes next in AI.
 
